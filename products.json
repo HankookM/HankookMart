@@ -55,6 +55,22 @@
             "type": "limit",
             "anim": "blink"
           }
+        },
+        {
+          "name": "꿀딸기",
+          "image": "https://github.com/HankookM/HankookMart/blob/main/resource/fruits/34%EB%94%B8%EA%B8%B0.webp?raw=true",
+          "price": "9,800원",
+          "unit": "3×4",
+          "badge": {
+            "text": "대박",
+            "type": "limit"
+          }
+        },
+        {
+          "name": "바나나",
+          "image": "https://github.com/HankookM/HankookMart/blob/main/resource/fruits/%EB%B0%94%EB%82%98%EB%82%98.webp?raw=true",
+          "price": "1,980원",
+          "unit": "1송이"
         }
       ]
     },
