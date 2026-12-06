@@ -149,20 +149,20 @@
         {
           "name": "맥심 모카골드믹스",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/grocery/%EB%A7%A5%EC%8B%AC%EC%BB%A4%ED%94%BC180.webp?raw=true",
-          "price": "29,900원",
-          "old_price": "36,800원",
+          "price": "34,800원",
+          "old_price": "39,800원",
           "unit": "220t"
         },
         {
           "name": "햇반",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/grocery/%ED%96%87%EB%B0%9810%EC%9E%85.webp?raw=true",
-          "price": "10,800원",
+          "price": "11,900원",
           "unit": "10개입"
         },
         {
           "name": "샘표 양조간장 501",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/grocery/condiment/%EC%96%91%EC%A1%B0%EA%B0%84%EC%9E%A5501.webp?raw=true",
-          "price": "10,900원",
+          "price": "13,800원",
           "unit": "1.7L+500ml",
           "badge": {
             "text": "전단세일",
@@ -170,16 +170,9 @@
           }
         },
         {
-          "name": "코카 콜라 / 코카 콜라 제로",
-          "image": "https://github.com/HankookM/HankookMart/blob/main/resource/grocery/drink/cok1.52.webp?raw=true",
-          "price": "각 1,980원",
-          "old_price": "각 3,980원",
-          "unit": "1.5L"
-        },
-        {
           "name": "초코파이 기획",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/grocery/snac/%EC%B4%88%EC%BD%94%ED%8C%8C%EC%9D%B4.webp?raw=true",
-          "price": "7,980원",
+          "price": "9,980원",
           "unit": "30입",
           "badge": {
             "text": "전단세일",
@@ -189,7 +182,7 @@
         {
           "name": "스팸 클래식 번들",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/grocery/can/spam3.webp?raw=true",
-          "price": "9,900원",
+          "price": "12,900원",
           "unit": "300g×3",
           "badge": {
             "text": "전단세일",
@@ -199,7 +192,7 @@
         {
           "name": "영양쌀",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/rice/%EC%98%81%EC%96%91%EC%8C%8020.webp?raw=true",
-          "price": "59,900원",
+          "price": "62,800원",
           "old_price": "74,800원",
           "unit": "20kg",
           "badge": {
@@ -210,8 +203,8 @@
         {
           "name": "슈퍼오닝",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/grocery/superoning.jpg?raw=true",
-          "price": "47,800원",
-          "old_price": "59,800",
+          "price": "49,800원",
+          "old_price": "59,800원",
           "unit": "10kg",
           "badge": {
             "text": "전단세일",
@@ -221,7 +214,7 @@
         {
           "name": "찰기가득 햇반",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/grocery/hatban.jpg?raw=true",
-          "price": "11,900",
+          "price": "12,900",
           "old_price": "14,800원",
           "unit": "12입/박스"
         },
@@ -266,19 +259,19 @@
         {
           "name": "오뚜기 양조식초",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/grocery/condiment/yangjoviniger.webp?raw=true",
-          "price": "1,680원",
+          "price": "1,980원",
           "unit": "1.5L"
         },
         {
           "name": "백설 고소한 참기름",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/grocery/condiment/gosoharmfullcharmoil.webp?raw=true",
-          "price": "5,980원",
+          "price": "6,980원",
           "unit": "450ml"
         },
         {
           "name": "백설 콩식용유",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/grocery/condiment/beanoil.jpg?raw=true",
-          "price": "4,980원",
+          "price": "5,980원",
           "unit": "1.8L"
         },
         {
