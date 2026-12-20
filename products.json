@@ -21,18 +21,6 @@
           "unit": "30구/판"
         },
         {
-          "name": "한돈 생 앞다리살",
-          "image": "https://github.com/HankookM/HankookMart/blob/main/resource/meat/%EC%95%9E%EB%8B%A4%EB%A6%AC.webp?raw=true",
-          "price": "6,980원",
-          "old_price": "10,800원",
-          "unit": "600g/근",
-          "badge": {
-            "text": "국내산",
-            "type": "limit",
-            "anim": "blink"
-          }
-        },
-        {
           "name": "아이스크림(바)",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/grocery/snac/icebar.jpg?raw=true",
           "price": "4,980원",
@@ -57,19 +45,9 @@
           }
         },
         {
-          "name": "꿀딸기",
-          "image": "https://github.com/HankookM/HankookMart/blob/main/resource/fruits/34%EB%94%B8%EA%B8%B0.webp?raw=true",
-          "price": "9,800원",
-          "unit": "3×4",
-          "badge": {
-            "text": "대박",
-            "type": "limit"
-          }
-        },
-        {
           "name": "바나나",
           "image": "https://github.com/HankookM/HankookMart/blob/main/resource/fruits/%EB%B0%94%EB%82%98%EB%82%98.webp?raw=true",
-          "price": "1,980원",
+          "price": "2,980원",
           "unit": "1송이"
         },
         {
@@ -128,12 +106,13 @@
       "tab_label": "정육코너",
       "products": [
         {
-          "name": "마장동 한우 국거리",
-          "image": "https://github.com/HankookM/HankookMart/blob/main/resource/meat/gukgeori.jpg?raw=true",
-          "price": "4,500원",
-          "unit": "100g",
+          "name": "한돈 생 앞다리살",
+          "image": "https://github.com/HankookM/HankookMart/blob/main/resource/meat/%EC%95%9E%EB%8B%A4%EB%A6%AC.webp?raw=true",
+          "price": "6,980원",
+          "old_price": "10,800원",
+          "unit": "600g/근",
           "badge": {
-            "text": "1++",
+            "text": "국내산",
             "type": "limit",
             "anim": "blink"
           }
